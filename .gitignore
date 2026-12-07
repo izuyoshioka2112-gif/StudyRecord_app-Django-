@@ -1,0 +1,21 @@
+# 仮想環境
+venv/
+.venv/
+
+# 環境変数
+.env
+
+# macOS
+.DS_Store
+
+# Pythonキャッシュ
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+media/
+
+# IDE
+.vscode/
+.idea/
